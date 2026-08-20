@@ -11,5 +11,5 @@ hello_cargo/
 Conditionals.rs
 datatypes.rs
 functions.rs
-main.rs
+/main.rs
 structBasics.rs
