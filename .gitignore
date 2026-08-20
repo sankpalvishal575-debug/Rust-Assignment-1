@@ -1,0 +1,15 @@
+# Rust build output
+target/
+
+# Compiled files
+*.exe
+*.pdb
+
+# Other Rust projects/files
+.vs/
+hello_cargo/
+Conditionals.rs
+datatypes.rs
+functions.rs
+main.rs
+structBasics.rs
